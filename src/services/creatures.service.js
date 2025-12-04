@@ -1,4 +1,5 @@
-const API_URL = 'http://localhost:3000/creatures';
+//const API_URL = 'http://localhost:3000/creatures';
+const API_URL = 'https://6931541411a8738467ce40ff.mockapi.io/creatures';
 
 export const creatureService = {
   getAll: async () => {
